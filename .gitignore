@@ -1,0 +1,6 @@
+.env
+firebase-key.json
+backend/.env
+backend/firebase-key.json
+venv/
+__pycache__/
